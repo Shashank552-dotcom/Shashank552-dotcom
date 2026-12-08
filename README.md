@@ -7,6 +7,7 @@ I'm a data analyst and MIS developer based in Delhi NCR. I work on HR and payrol
 - **HR, attendance and payroll software**, installed on your own server (see Sutrix HR below)
 - **MIS dashboards and automated reports** in Excel (Power Query, VBA) and Power BI, refreshed with one click instead of rebuilt by hand
 - **SQL reporting and data clean-up**: turning scattered Excel files into one reliable database and report set
+- **School management software**: attendance, leave, homework and parent updates (see School Suite below)
 - **Small internal tools**: work allocation, inventory and daily task trackers
 
 ---
@@ -19,6 +20,16 @@ Every payslip shows how each rupee was calculated. It runs on the company's own 
 **[Try the live demo](https://shashank552-dotcom.github.io/sutrix-hr/)** (no sign-up; runs in your browser on sample data)
 
 [![Sutrix HR - My day](https://raw.githubusercontent.com/Shashank552-dotcom/sutrix-hr/main/screenshots/01_my_day.jpg)](https://github.com/Shashank552-dotcom/sutrix-hr)
+
+---
+
+### Featured: [School Suite](https://github.com/Shashank552-dotcom/school-suite)
+
+Attendance, leave, homework, notices and admission enquiries for schools, with separate views for the principal, teachers and parents. It sits alongside the school's own website, and student data stays on the school's server.
+
+**[Try the live demo](https://shashank552-dotcom.github.io/school-suite/)** (no sign-up; invented sample school)
+
+[![School Suite - principal view](https://raw.githubusercontent.com/Shashank552-dotcom/school-suite/main/screenshots/02_principal_today.jpg)](https://github.com/Shashank552-dotcom/school-suite)
 
 ---
 
@@ -36,7 +47,7 @@ Every payslip shows how each rupee was calculated. It runs on the company's own 
 
 ### Work with me
 
-I'm available for freelance projects: dashboards, report automation and custom HR/payroll set-ups.
+I'm available for freelance projects: dashboards, report automation, custom HR/payroll set-ups and school software.
 
 - LinkedIn: [shashank-bajpai](https://www.linkedin.com/in/shashank-bajpai-53871222a)
 - Freelancer: [shashankb73](https://www.freelancer.com/u/shashankb73)
